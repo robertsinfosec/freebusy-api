@@ -21,18 +21,18 @@
     "test:coverage": "vitest run --coverage --coverage.reporter=html --coverage.reporter=text --coverage.reporter=json-summary --coverage.reporter=lcov"
   },
   "devDependencies": {
-    "@apidevtools/swagger-parser": "^12.1.0",
-    "@cloudflare/workers-types": "^4.20260317.1",
-    "@eslint/js": "^9.19.0",
-    "@vitest/coverage-v8": "^4.1.11",
+    "@apidevtools/swagger-parser": "^13.1.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "ajv": "^8.18.0",
     "ajv-formats": "^3.0.1",
-    "eslint": "^10.8.1",
-    "globals": "^17.2.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.57.1",
-    "vitest": "^4.1.11",
-    "wrangler": "^4.76.0",
-    "yaml": "^2.8.2"
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0",
+    "yaml": "^2.9.1"
   }
 }
